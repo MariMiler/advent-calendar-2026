@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "Kalendarz adwentowy"
+  },
+  "intro": {
+    "title": "Kalendarz adwentowy",
+    "lead":"Każdego dnia nowe małe świąteczne wyzwanie."
+  },
+  "village": {
+    "dayLabel": "Dzień {n}",
+    "locked": "zamknięte do {date}",
+    "available": "można otworzyć",
+    "opened": "otwarte",
+    "completed": "wykonane",
+    "aria": "Zaśnieżona wioska z 24 domkami",
+    "prev": "Wstecz",
+    "next": "Dalej",
+    "today": "Do dzisiejszego domku"
+  },
+  "units": {
+    "days": {
+      "one": "dzień",
+      "few": "dni",
+      "many": "dni",
+      "other": "dni"
+    },
+    "hours": {
+      "one": "godzina",
+      "few": "godziny",
+      "many": "godzin",
+      "other": "godziny"
+    },
+    "minutes": {
+      "one": "minuta",
+      "few": "minuty",
+      "many": "minut",
+      "other": "minuty"
+    },
+    "seconds": {
+      "one": "sekunda",
+      "few": "sekundy",
+      "many": "sekund",
+      "other": "sekundy"
+    }
+  },
+  "card": {
+    "complete": "Zrobione!",
+    "completed": "✓ Zrobione",
+    "close": "Zamknij"
+  }
+}

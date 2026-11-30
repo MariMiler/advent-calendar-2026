@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Advent Calendar 2026"
+  },
+  "intro": {
+    "title": "Advent Calendar",
+    "lead": "Every day brings a small new Christmas challenge."
+},
+  "village":
+  {
+    "dayLabel": "Day {n}",
+    "locked": "locked until {date}",
+    "available": "ready to open",
+    "opened": "opened",
+    "completed": "completed",
+    "aria": "Snowy village with 24 little houses",
+    "prev": "Back",
+    "next": "Next",
+    "today": "Go to today's house"
+  },
+  "units": {
+    "days": {
+      "one": "day",
+      "other": "days"
+    },
+    "hours": {
+      "one": "hour",
+      "other": "hours"
+    },
+    "minutes": {
+      "one": "minute",
+      "other": "minutes"
+    },
+    "seconds": {
+      "one": "second",
+      "other": "seconds"
+    }
+  },
+  "card": {
+    "complete": "Completed",
+    "completed": "✓ Completed",
+    "close": "Close"
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Advent 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Scada:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/village.css">
+<link rel="stylesheet" href="css/scenes.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="star s1"></i><i class="star s2"></i><i class="star s3"></i><i class="star s4"></i><i class="star s5"></i><i class="star s6"></i></div>
+
+<nav class="lang" aria-label="Language">
+  <button type="button" data-lang="uk" lang="uk">UA</button>
+  <button type="button" data-lang="pl" lang="pl">PL</button>
+  <button type="button" data-lang="en" lang="en">EN</button>
+</nav>
+
+<main id="intro" class="intro">
+  <h1 data-i18n="intro.title"></h1>
+  <p class="lead" data-i18n="intro.lead"></p>
+
+<div class="wreath" role="timer" aria-live="off">
+  <img src="assets/wianek.svg" alt="" width="1258" height="1203">
+
+  <div class="wreath-days">
+    <span class="num" data-unit="days">--</span>
+    <span class="unit" data-unit-label="days"></span>
+  </div>
+
+  <ul class="clock">
+    <li>
+      <span class="num" data-unit="hours">--</span>
+      <span class="unit" data-unit-label="hours"></span>
+    </li>
+    <li>
+      <span class="num" data-unit="minutes">--</span>
+      <span class="unit" data-unit-label="minutes"></span>
+    </li>
+    <li>
+      <span class="num" data-unit="seconds">--</span>
+      <span class="unit" data-unit-label="seconds"></span>
+    </li>
+  </ul>
+</div>
+
+<section id="village" class="village" hidden></section>
+
+<div class="snow" aria-hidden="true"></div>
+
+<script src="js/creator-loader.js"></script>
+<script src="js/warsaw-time.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/config.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/car.js"></script>
+<script src="js/card.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/village.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+/* Kacperkowo UI Kit tokens (from Figma "Ui-Kit: Preview") */
+:root{
+  --snow:#faeeeb; --paper:#e8d7b9; --dusk-top:#3c61a7; --dusk-mid:#456f8c;
+  --dusk-low:#84b1ce; --dusk-glow:#cfa9b9; --pine:#275039; --pine-deep:#052412;
+  --berry:#781111; --brown:#492f02; --gold:#e39d24;
+  ---font-display: "Scada", sans-serif;
+  --font-body: "Scada", sans-serif;
+}
